@@ -1,0 +1,6 @@
+{
+  "appId": "com.terrywebster.catch22",
+  "appName": "Catch22",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
