@@ -16,3 +16,4 @@ document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()
 function sendMessage(){const v=document.getElementById('message');if(!v.value.trim())return;const d=document.createElement('div');d.className='chatmsg';d.textContent='You: '+v.value;v.parentElement.insertAdjacentElement('afterend',d);v.value=''}
 function addCatch(){const s=document.getElementById('species').value,m=document.getElementById('mark').value||'Location not entered';const d=document.createElement('div');d.className='row';d.textContent=s+' · '+m+' · '+new Date().toLocaleDateString();document.getElementById('catches').prepend(d)}
 </script></body></html>
+<!-- Android APK build configured -->
