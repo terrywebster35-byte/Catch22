@@ -1,0 +1,16 @@
+{
+  "name": "catch22",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catch22 sea fishing companion test app",
+  "scripts": {
+    "android": "cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.1",
+    "@capacitor/core": "6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.1"
+  }
+}
